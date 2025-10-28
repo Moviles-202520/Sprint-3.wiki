@@ -1,22 +1,26 @@
 # Business Questions to implement
 
-## 1
+## BQ1
 Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
-## 2
+## BQ2
 Is there a statistically significant difference in the veracity ratings of articles based on their original source?
-## 3 
+## BQ3 
 What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
-## 4 
+## BQ4 
 What is the distribution of user-assigned ratings for veracity and political bias across different news categories?
-## 5
+## BQ5
 How does user engagement (session length and completion rates) correlate with the accuracy of their veracity ratings, and can we use this to improve both user experience and data quality?
 
 # Connectivity Scenarios to implement
 ## 1
-### Scenario: A user is navigating through the app and loses connection.
+### Scenario: 
+A user is navigating through the app and loses connection.
 
-### Solution: The app periodically fetches from the database a extended amount of what the user is seeing. Not only what appears in screen, that way if the user loses connection the user has available additional information until the connection returns.
+### Solution: 
+The app periodically fetches from the database a extended amount of what the user is seeing. Not only what appears in screen, that way if the user loses connection the user has available additional information until the connection returns.
 ## 2
-### Scenario: A user is filing a review and the app loses connection.
+### Scenario: 
+A user is filing a review and the app loses connection.
 
-### Solution 2: The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
+### Solution 2: 
+The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
