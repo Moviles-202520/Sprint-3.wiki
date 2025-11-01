@@ -24,3 +24,36 @@ A user is filing a review and the app loses connection.
 
 ### Solution 2: 
 The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
+
+# List of features:
+
+### From the Sprint 2:
+
+* Fingerprint
+* Screen Brightness
+* Authentication - Login View
+* External Services - Supabase
+* Login and Regiter Screen
+* News Feed Screen
+* News Detail
+
+### From this Sprint 3:
+
+*Caching Strategies
+*Managing Local Storage
+*Multithreading
+*Eventual Connectivity Strategy
+
+### Kotlin:
+
+Specify what is your eventual connectivity strategy(ies).
+d. Specify what is your local storage strategy(ies).
+e. Specify what is your multi-threading strategy(ies).
+f. Specify what is your caching strategy(ies)
+
+### Flutter:
+
+Specify what is your eventual connectivity strategy(ies).
+d. Specify what is your local storage strategy(ies).
+e. Specify what is your multi-threading strategy(ies).
+f. Specify what is your caching strategy(ies)
