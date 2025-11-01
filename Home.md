@@ -19,26 +19,21 @@ All the necessary features were adequately implemented prior to the development 
 
 
 # 2. Eventual connectivity scenarios:
-* 1. A user is navigating through the app and loses connection.
+1. A user is navigating through the app and loses connection.
 The app periodically fetches from the database a extended amount of what the user is seeing. Not only what appears in screen, that way if the user loses connection the user has available additional information until the connection returns.
-* 2. A user is filing a review and the app loses connection.
+2. A user is filing a review and the app loses connection.
 The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
 
 
 # 3. Business Questions to implement
-## BQ1
-Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
-## BQ2
-Is there a statistically significant difference in the veracity ratings of articles based on their original source?
+* BQ1 Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
+* BQ2 Is there a statistically significant difference in the veracity ratings of articles based on their original source?
 Implemented by Samuel Ramírez in Kotlin
-## BQ3 
-What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
-## BQ4 
+* BQ3 What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
+* BQ4 
 What is the distribution of user-assigned ratings for veracity and political bias across different news categories?
-
 Implemented by Jose Botello
-
-## BQ5
+* BQ5
 How does user engagement (session length and completion rates) correlate with the accuracy of their veracity ratings, and can we use this to improve both user experience and data quality?
 
 # 4. Multithreading/Concurrency Strategy:
