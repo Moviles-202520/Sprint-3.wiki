@@ -52,5 +52,5 @@ How does user engagement (session length and completion rates) correlate with th
 # 6. Eventual Connectivity Strategy:
 # 7. Caching Strategy:
 
-### Ethics Video:
+## Ethics Video:
 
