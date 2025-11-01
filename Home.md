@@ -19,17 +19,9 @@ All the necessary features were adequately implemented prior to the development 
 
 
 # 2. Eventual connectivity scenarios:
-## 1
-### Scenario: 
-A user is navigating through the app and loses connection.
-
-### Solution: 
+* 1. A user is navigating through the app and loses connection.
 The app periodically fetches from the database a extended amount of what the user is seeing. Not only what appears in screen, that way if the user loses connection the user has available additional information until the connection returns.
-## 2
-### Scenario: 
-A user is filing a review and the app loses connection.
-
-### Solution 2: 
+* 2. A user is filing a review and the app loses connection.
 The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
 
 
