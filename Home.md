@@ -31,6 +31,12 @@ A user is filing a review and the app loses connection.
 ### Solution 2: 
 The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
 
+## 3
+### Scenario:
+A user is on any screen of the app and loses connection.
+
+### Solution 3: 
+The app shows a banner at the top of the screen that indicates that the connection is lost, it turns green when the connection is regained.
 
 # 3. Business Questions to implement
 ## BQ1
