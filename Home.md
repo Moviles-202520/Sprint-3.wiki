@@ -15,6 +15,7 @@ All the necessary features were adequately implemented prior to the development 
 * Managing Local Storage
 * Multithreading
 * Eventual Connectivity Strategy
+* Comment Realization by users
 
 
 # 2. Eventual connectivity scenarios:
@@ -31,18 +32,13 @@ A user is filing a review and the app loses connection.
 ### Solution 2: 
 The app saves a draft locally when the user clicks publish. And publishes the draft saved locally when the connection is restored.
 
-## 3
-### Scenario:
-A user is on any screen of the app and loses connection.
-
-### Solution 3: 
-The app shows a banner at the top of the screen that indicates that the connection is lost, it turns green when the connection is regained.
 
 # 3. Business Questions to implement
 ## BQ1
 Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
 ## BQ2
 Is there a statistically significant difference in the veracity ratings of articles based on their original source?
+Implemented by Samuel Ramírez in Kotlin
 ## BQ3 
 What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
 ## BQ4 
@@ -54,8 +50,10 @@ Implemented by Jose Botello
 How does user engagement (session length and completion rates) correlate with the accuracy of their veracity ratings, and can we use this to improve both user experience and data quality?
 
 # 4. Multithreading/Concurrency Strategy:
+As an app that has constant API petitions to its database. The app can not allow these petitions to crash the main thread. Or if a petition crashes, it can not crash the entire app. To solve this problem the team implemented a multi-thread strategy. Were every API task has its own independent thread. When an API is called. A thread is initialized to complete this task
 # 5. Local Storage Strategy:
 # 6. Eventual Connectivity Strategy:
+Here the team used the advantage of having available a local storage within the device. In optimal conditions the user writes a comment pushes the button and when reloading the page it appears. When not having internet connection, we as a team do not want the app to crash or the user to lose its ideas. For that the app must save locally the comment. And when connection is restored the comment is published and seen in the app.
 # 7. Caching Strategy:
 
 ## Ethics Video:
