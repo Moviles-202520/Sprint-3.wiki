@@ -53,7 +53,8 @@ How does user engagement (session length and completion rates) correlate with th
 As an app that has constant API petitions to its database. The app can not allow these petitions to crash the main thread. Or if a petition crashes, it can not crash the entire app. To solve this problem the team implemented a multi-thread strategy. Were every API task has its own independent thread. When an API is called. A thread is initialized to complete this task
 # 5. Local Storage Strategy:
 # 6. Eventual Connectivity Strategy:
-Here the team used the advantage of having available a local storage within the device. In optimal conditions the user writes a comment pushes the button and when reloading the page it appears. When not having internet connection, we as a team do not want the app to crash or the user to lose its ideas. For that the app must save locally the comment. And when connection is restored the comment is published and seen in the app.
+* Stragegy 1: Here the team used the advantage of having available a local storage within the device. In optimal conditions the user writes a comment pushes the button and when reloading the page it appears. When not having internet connection, we as a team do not want the app to crash or the user to lose its ideas. For that the app must save locally the comment. And when connection is restored the comment is published and seen in the app.
+* Strategy 2: This strategy makes the app handle moments when there is no internet in a simple and friendly way. The app keeps checking if there is a connection or not. When the internet goes away, it shows a clear message at the top saying something like “No internet, trying to reconnect,” so the user knows what is happening. The app does not crash or stop working — it waits quietly. When the internet comes back, the message disappears and everything continues normally. This helps keep the user calm and informed instead of confused.
 # 7. Caching Strategy:
 
 ## Ethics Video:
