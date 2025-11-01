@@ -54,3 +54,4 @@ How does user engagement (session length and completion rates) correlate with th
 
 ## Ethics Video:
 
+https://uniandes-my.sharepoint.com/:v:/r/personal/j_botello_uniandes_edu_co/Documents/[EthicsS3.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/j_botello_uniandes_edu_co/Documents/EthicsS3.mp4?csf=1&web=1&e=8kLXht&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=8kLXht&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
