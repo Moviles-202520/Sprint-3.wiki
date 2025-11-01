@@ -41,6 +41,9 @@ Is there a statistically significant difference in the veracity ratings of artic
 What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
 ## BQ4 
 What is the distribution of user-assigned ratings for veracity and political bias across different news categories?
+
+Implemented by Jose Botello
+
 ## BQ5
 How does user engagement (session length and completion rates) correlate with the accuracy of their veracity ratings, and can we use this to improve both user experience and data quality?
 
@@ -48,3 +51,6 @@ How does user engagement (session length and completion rates) correlate with th
 # 5. Local Storage Strategy:
 # 6. Eventual Connectivity Strategy:
 # 7. Caching Strategy:
+
+### Ethics Video:
+
