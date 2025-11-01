@@ -11,10 +11,10 @@ All the necessary features were adequately implemented prior to the development 
 * News Detail
 
 ### From this Sprint 3:
-*Caching Strategies
-*Managing Local Storage
-*Multithreading
-*Eventual Connectivity Strategy
+* Caching Strategies
+* Managing Local Storage
+* Multithreading
+* Eventual Connectivity Strategy
 
 
 # 2. Eventual connectivity scenarios:
