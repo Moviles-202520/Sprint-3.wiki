@@ -1,6 +1,22 @@
 # 1. All the features from Sprint 2:
 All the necessary features were adequately implemented prior to the development of Sprint 3. 
 
+### From the Sprint 2:
+* Fingerprint
+* Screen Brightness
+* Authentication - Login View
+* External Services - Supabase
+* Login and Regiter Screen
+* News Feed Screen
+* News Detail
+
+### From this Sprint 3:
+*Caching Strategies
+*Managing Local Storage
+*Multithreading
+*Eventual Connectivity Strategy
+
+
 # 2. Eventual connectivity scenarios:
 ## 1
 ### Scenario: 
@@ -17,7 +33,6 @@ The app saves a draft locally when the user clicks publish. And publishes the dr
 
 
 # 3. Business Questions to implement
-
 ## BQ1
 Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
 ## BQ2
@@ -33,36 +48,3 @@ How does user engagement (session length and completion rates) correlate with th
 # 5. Local Storage Strategy:
 # 6. Eventual Connectivity Strategy:
 # 7. Caching Strategy:
-
-# List of features:
-
-### From the Sprint 2:
-
-* Fingerprint
-* Screen Brightness
-* Authentication - Login View
-* External Services - Supabase
-* Login and Regiter Screen
-* News Feed Screen
-* News Detail
-
-### From this Sprint 3:
-
-*Caching Strategies
-*Managing Local Storage
-*Multithreading
-*Eventual Connectivity Strategy
-
-### Kotlin:
-
-Specify what is your eventual connectivity strategy(ies).
-d. Specify what is your local storage strategy(ies).
-e. Specify what is your multi-threading strategy(ies).
-f. Specify what is your caching strategy(ies)
-
-### Flutter:
-
-Specify what is your eventual connectivity strategy(ies).
-d. Specify what is your local storage strategy(ies).
-e. Specify what is your multi-threading strategy(ies).
-f. Specify what is your caching strategy(ies)
