@@ -52,3 +52,4 @@ https://uniandes-my.sharepoint.com/:v:/g/personal/j_botello_uniandes_edu_co/EXOu
 https://github.com/Moviles-202520/Sprint-3-Kotlin.git
 
 ## Flutter Repo
+https://github.com/Moviles-202520/Sprint-3-Flutter.git
