@@ -47,3 +47,8 @@ As an app that has constant API petitions to its database. The app can not allow
 ## Ethics Video:
 
 https://uniandes-my.sharepoint.com/:v:/g/personal/j_botello_uniandes_edu_co/EXOuTvdIlsNBpaH2vquhu6sBAHY8OWC7IYwQ9dgwThMBww?e=bSCHZP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+
+## Kotlin Repo
+https://github.com/Moviles-202520/Sprint-3-Kotlin.git
+
+## Flutter Repo
